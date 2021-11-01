@@ -63,4 +63,4 @@ $leadOperation->createLead(new \Aggunawan\Auto2000LMS\Objects\Lead());
 Untuk operasi mengirim Leads bisa dilihat pada halaman [Send new Leads](https://github.com/aggunawan/auto2000-lms-sdk/wiki/Send-new-Leads).
 
 Untuk dokumentasi lebih lengkap pada `\Aggunawan\Auto2000LMS\Objects\HttpClient` bisa dilihat pada halaman
-[HttpClient](https://github.com/aggunawan/auto2000-lms-sdk/wiki/HttpClient)
+[HttpClient](https://github.com/aggunawan/auto2000-lms-sdk/wiki/HttpClient).
