@@ -1,5 +1,9 @@
+## Intro
+
 Sebelum melakukan pemanggilan pada API Auto2000 LMS. Kita harus menukar Client ID dan Client Secret yang kita miliki
 dengan Oauth Bearer Token.
+
+## Manual Authentication
 
 Untuk melakukannya kita bisa menggunakan `\Aggunawan\Auto2000LMS\Operations\Authentication::class` dengan
 object `\Symfony\Contracts\HttpClient\HttpClientInterface::class` sebagai _constructor parameter_.
@@ -32,6 +36,8 @@ echo "Token Scope : {$token->getScope()}\n";
 
 Untuk selanjutnya kita bisa menggunakan token tersebut untuk melakukan API Call pada Auto2000 LMS System.
 
+## Automatic Authentication
+
 Untuk mempermudah membuat object _HttpClient_. Kita bisa menggunakan `\Aggunawan\Auto2000LMS\Objects\HttpClient` dengan
 merefactor kode diatas.
 
@@ -54,7 +60,7 @@ $leadOperation = new \Aggunawan\Auto2000LMS\Operations\GeneralLead($authenticate
 $leadOperation->createLead(new \Aggunawan\Auto2000LMS\Objects\Lead());
 ```
 
-Untuk operasi mengirim Leads bisa dilihat pada halaman "Send new Leads".
+Untuk operasi mengirim Leads bisa dilihat pada halaman [Send new Leads](https://github.com/aggunawan/auto2000-lms-sdk/wiki/Send-new-Leads).
 
 Untuk dokumentasi lebih lengkap pada `\Aggunawan\Auto2000LMS\Objects\HttpClient` bisa dilihat pada halaman
-"HttpClient" 
+[HttpClient](https://github.com/aggunawan/auto2000-lms-sdk/wiki/HttpClient)
